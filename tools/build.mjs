@@ -472,8 +472,8 @@ function profile() {
   const body = `<main id="main">
 <div class="wrap">
 <section class="profile-top" aria-labelledby="p-h">
+<p class="mono kicker pt-kicker">Profile</p>
 <header class="pt-head">
-<p class="mono kicker">Profile</p>
 <h1 id="p-h" class="h1">Architect &amp; Urbanist</h1>
 </header>
 <div class="portrait">${img(r, "profile/portrait", "Portrait of Filipe Meltzer, seated, in black and white", { sizes: "(min-width: 900px) 30vw, 100vw", eager: true })}</div>
