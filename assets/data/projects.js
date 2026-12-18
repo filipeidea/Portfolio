@@ -58,7 +58,7 @@ window.PROJECTS = [
     summary:
       "A multi-family residential building in Balneário Camboriú with glazed living floors, generous terraces and a stone-lined base.",
     description: [
-      "On Praia do Estaleiro, the office describes the building as taking its form from erosion — natural rock and human intervention combined. Native vegetation is preserved, reflecting pools occupy the ground floor and private pools in the units meet the original rock (Architects Office project description).",
+      "On Praia do Estaleiro, the office describes the building as shaped by erosion, a mix of natural rock and human intervention. Native vegetation is preserved, reflecting pools occupy the ground floor and private pools in the units meet the original rock (Architects Office project description).",
       "Glazed floors with deep terraces sit above a solid base, where a carved, stone-lined void with planting creates an outdoor room at the foot of the building."
     ],
     cover: "monolyt/front",
@@ -84,7 +84,7 @@ window.PROJECTS = [
     yearNote: "design",
     area: "27,771 m² (site)",
     practice: "Architects Office",
-    position: "Dedicated architect",
+    position: "Concept architect",
     stages: ["Feasibility study", "Schematic design", "Design development", "Permit drawings"],
     role: "Member of the project team from the feasibility study through schematic design, design development and the permit drawings. The award was given to the office’s project team.",
     awards: [
@@ -147,7 +147,7 @@ window.PROJECTS = [
       "A residential tower in Londrina built on one square grid: four apartments per floor around a central core, behind a deep concrete frame.",
     description: [
       "The site is a 2,335 m² plot in the Gleba Palhano district. The brief asked for apartments with three suites, four per floor, and a leisure floor with a 25 m pool, a gym and gourmet spaces.",
-      "The concept starts from the square: the Renaissance plans of the Palazzo Farnese and Palladio’s Villa La Rotonda, and the Sierpinski carpet, a square divided into nine with its centre removed, repeated at every scale. The tower follows the same rule — a square plan with the core at its centre and four apartments around it.",
+      "The concept starts from the square: the Renaissance plans of the Palazzo Farnese and Palladio’s Villa La Rotonda, and the Sierpinski carpet, a square divided into nine with its centre removed, repeated at every scale. The tower follows the same rule: a square plan, the core in the middle and four apartments around it.",
       "One structural grid of 5.60 m, divided into 1.40 m modules, organises everything: two parking spaces fit between columns in the basements, and the bedrooms, bathrooms and wardrobes take whole modules above. On the facade the grid becomes a deep concrete frame filled with glazing, timber screens and balconies.",
       "92 apartments of about 120 m² each, with 21,400 m² of built area."
     ],
@@ -158,7 +158,7 @@ window.PROJECTS = [
         { img: "murata/tower", alt: "The tower seen from the avenue among trees: a slender square tower with a deep concrete frame and warm infill panels" },
         { img: "murata/below", alt: "The tower seen from below through the trees" }
       ] },
-      { layout: "wide", img: "murata/fractal", alt: "Four squares showing the Sierpinski carpet: a square divided into nine with the centre removed, repeated at smaller scales", caption: "Concept — the Sierpinski carpet", natural: true },
+      { layout: "wide", img: "murata/fractal", alt: "Four squares showing the Sierpinski carpet: a square divided into nine with the centre removed, repeated at smaller scales", caption: "Concept: the Sierpinski carpet", natural: true },
       { layout: "pair", images: [
         { img: "murata/plan", alt: "Typical floor plan: four apartments around the central core on the square grid", caption: "Typical floor plan" },
         { img: "murata/section", alt: "Section of the tower above the basements on the sloping site", caption: "Section" }
@@ -181,7 +181,7 @@ window.PROJECTS = [
     yearNote: "design",
     area: "49,811 m²",
     practice: "Architects Office",
-    position: "Dedicated architect",
+    position: "Concept architect",
     stages: ["Feasibility study"],
     role: "Member of the concept team during the feasibility study.",
     awards: [],
@@ -220,14 +220,14 @@ window.PROJECTS = [
     yearNote: "design",
     area: "1,458 m²",
     practice: "Architects Office",
-    position: "Dedicated architect",
+    position: "Concept architect",
     stages: ["Feasibility study", "Schematic design"],
     role: "Member of the concept team during the feasibility study and schematic design. I drew the freehand studies of Portuguese architecture made for the project, shown in the Sketchbook.",
     awards: [],
     summary:
       "A country estate in Marateca that reinterprets Portuguese rural architecture: whitewashed volumes, pitched roofs and stone bases arranged around courtyards.",
     description: [
-      "The design grew out of a series of hand sketches studying Portuguese architecture across the centuries — palaces, monasteries, chimneys, tiles and openings — which informed the design of the new buildings."
+      "The design started from a series of hand sketches of Portuguese architecture: palaces, monasteries, chimneys, tiles and openings. They shaped the new buildings."
     ],
     cover: "quinta/approach",
     gallery: [
@@ -256,7 +256,7 @@ window.PROJECTS = [
     yearNote: "design",
     area: "1,291 m²",
     practice: "Triptyque Architecture",
-    position: "Dedicated architect",
+    position: "Concept architect",
     stages: ["Schematic design", "Design development", "Pre-construction documents", "Construction documents", "Issued for construction"],
     role: "Coordinated the architecture with the engineering consultants’ projects in every stage up to issue for construction, except the initial concept.",
     awards: [],
@@ -331,10 +331,10 @@ window.PROJECTS = [
     summary:
       "A cultural port on the shore of a lagoon in Tramandaí: a long linear structure of glued-laminated eucalyptus arches with a viewing park on its roof.",
     description: [
-      "My final thesis project, in which I set out to express the values I consider essential in architecture. The central concept is a large linear structure running along the edge of the lagoon. Each arch is made of glued-laminated timber using eucalyptus, a sustainable choice thanks to its fast growth, durability and capacity for renewal. Natural stone and reinforced concrete complete the landscape.",
-      "The roof is designed as a park and viewpoint for watching the sunset over the lagoon. The whole complex is planned for pedestrians and hosts fish markets — with space for processing and storage that supports local cooperatives — as well as concerts and performances.",
-      "Concept and materials were inspired by the sarilhos: small elevated timber shelters on striking posts set in the lagoon, used by local fishermen to store their boats. Many are in poor condition or hard to reach. The 'port' does not receive large ships; it welcomes the small fisherman with contemporary versions of the sarilho, giving more democratic access to this tool of artisanal fishing.",
-      "The project was approved by the examining board and praised for its originality and execution."
+      "My final thesis at UNISINOS. On the Tramandaí lagoon, fishermen keep their boats in sarilhos: small timber shelters on posts, out in the water. Many are in poor condition or hard to reach.",
+      "The project starts from them. It is a long structure of glued-laminated eucalyptus arches that follows the edge of the lagoon. Eucalyptus because it grows fast and lasts. Stone and reinforced concrete complete the landscape.",
+      "The “port” doesn’t receive ships. It receives the small-scale fisherman, with contemporary versions of the sarilho, fish markets with space for the cooperatives, and room for concerts. The roof is a park, where you can watch the sun set over the lagoon.",
+      "The project was approved by the examining board."
     ],
     credit: "Images by the author. The renders were reworked with generative AI from the original thesis renders, keeping the design.",
     cover: "tramandai/canopy",
@@ -367,7 +367,7 @@ window.PROJECTS = [
     yearNote: "design",
     area: "6,238 m²",
     practice: "Architects Office",
-    position: "Dedicated architect",
+    position: "Concept architect",
     stages: ["Feasibility study", "Schematic design"],
     role: "Member of the concept team during the feasibility study and schematic design.",
     awards: [],
@@ -398,7 +398,7 @@ window.PROJECTS = [
     yearNote: "design",
     area: "21,726 m²",
     practice: "Architects Office",
-    position: "Dedicated architect",
+    position: "Concept architect",
     stages: ["Feasibility study", "Schematic design"],
     role: "Member of the concept team during the feasibility study and schematic design.",
     awards: [],
@@ -428,7 +428,7 @@ window.PROJECTS = [
     yearNote: "design",
     area: "2,653 m²",
     practice: "Architects Office",
-    position: "Dedicated architect",
+    position: "Concept architect",
     stages: ["Feasibility study", "Schematic design"],
     role: "Member of the concept team during the feasibility study and schematic design.",
     awards: [],

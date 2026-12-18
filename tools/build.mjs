@@ -199,7 +199,7 @@ function home() {
 <section id="projects" class="wrap section" aria-labelledby="proj-h">
 <div class="section-head">
 <p class="mono">Selected projects</p>
-<h2 id="proj-h" class="h2">From a single house to a masterplan in the forest — ${PROJECTS.length} projects across scales and programmes.</h2>
+<h2 id="proj-h" class="h2">From a single house to a masterplan in the forest: ${PROJECTS.length} projects of every size.</h2>
 </div>
 <div class="filters" role="group" aria-label="Filter projects by category" hidden>${cats.map((c) => {
     const n = c === "All" ? PROJECTS.length : PROJECTS.filter((p) => p.category === c).length;
@@ -237,7 +237,7 @@ function home() {
 <p class="mono">Profile</p>
 <div>
 <h2 id="pr-h" class="h2">From brief and constraints to a clear architectural proposal.</h2>
-<p class="teaser-text">Concept design, feasibility and zoning studies, schematic design and coordination with engineering consultants — and, before Architects Office, three years running my own residential and interior projects through to construction.</p>
+<p class="teaser-text">Concept design, feasibility and zoning studies, schematic design and coordination with engineering consultants. Before Architects Office, I spent three years running my own practice, taking houses and interiors all the way to construction.</p>
 <p class="intro-links"><a class="link-arrow" href="profile.html">Read the profile ${ARROW}</a> <a class="link-arrow" href="resume.html">Résumé ${ARROW}</a></p>
 </div>
 </div>
@@ -324,7 +324,7 @@ ${gallery}
 // ---------- sketchbook ----------
 const SKETCHBOOK = [
   { id: "quinta", label: "01 · For the project Quinta, Portugal", title: "Reading Portuguese architecture through time",
-    text: "Before the design of the Quinta, I drew the architecture of Portugal — palaces, castles, churches, squares, houses, chimneys, tiles and openings — to understand its proportions and details and reinterpret them in a contemporary estate.",
+    text: "Before the design of the Quinta, I drew the architecture of Portugal: palaces, castles, churches, squares, houses, chimneys, tiles and openings. I wanted to understand its proportions and details before reinterpreting them in a contemporary estate.",
     link: ["projects/quinta.html", "See the Quinta project"],
     items: [
       ["sketch/q-manueline", "Detailed pen drawing of an ornate Manueline church facade with pinnacles and a carved portal", "Church facade"],
@@ -403,8 +403,8 @@ ${g.items.map(scene).join("\n")}
 <header class="wrap p-head">
 <p class="mono kicker">Sketchbook</p>
 <h1 class="h1">Thinking with the hand</h1>
-<p class="lede">I start most projects on paper. These freehand drawings were made to read existing architecture, test spatial ideas, brief the people producing renders and tell the story of a concept — most of them for projects at Architects Office.</p>
-<p class="hint mono-plain dw-hint" hidden>Scroll, and each drawing draws itself again — line first, then colour.</p>
+<p class="lede">I start most projects on paper. These freehand drawings were made to read existing architecture, test spatial ideas, brief the people producing renders and tell the story of a concept. Most of them were for projects at Architects Office.</p>
+<p class="hint mono-plain dw-hint" hidden>Scroll, and each drawing draws itself again: line first, then colour.</p>
 <ol class="dw-index">${index}</ol>
 </header>
 ${groups}
@@ -495,7 +495,7 @@ function profile() {
 <section class="cv-block" aria-labelledby="ai">
 <h2 id="ai" class="mono">AI and digital tools</h2>
 <div>
-<p class="lede">${esc(FACTS.headline)}</p>
+<p class="lede">I build my own digital tools and use AI to speed up feasibility, documentation and presentation.</p>
 <dl class="ai-list">${FACTS.aiTools.map((t) => `<div><dt>${esc(t.title)}</dt><dd>${esc(t.text)}</dd></div>`).join("")}</dl>
 <p class="actions"><a class="link-arrow" href="lab.html">Two building-code tools, emergency stairs and elevator traffic, are free to use in the Lab ${ARROW}</a></p>
 </div>
@@ -543,7 +543,7 @@ function resume() {
 <h1 id="r-name">${esc(FACTS.name)}</h1>
 <p class="role">${esc(FACTS.title)}</p>
 <p class="contact-line"><span>${esc(FACTS.base)}</span><a href="${FACTS.linkedin}" rel="noopener">linkedin.com/in/filipemeltzer</a>${FACTS.email ? `<a href="mailto:${esc(FACTS.email)}">${esc(FACTS.email)}</a>` : ""}<span>${esc(FACTS.registration)}</span></p>
-<p class="summary"><span>${esc(FACTS.headline)}</span> <span>Architect and urbanist working on residential, mixed-use, hospitality, corporate and urban-scale projects. Concept design, feasibility, zoning and area studies, schematic design, coordination with engineering consultants and architectural representation, including hand sketching.</span></p>
+<p class="summary">Architect and urbanist working on residential, mixed-use, hospitality, corporate and urban-scale projects, who builds his own digital tools and uses AI to speed up feasibility, documentation and presentation. Concept design, feasibility, zoning and area studies, schematic design, coordination with engineering consultants and architectural representation, including hand sketching.</p>
 <div class="r-grid">
 <div>
 <h2>Experience</h2>
@@ -643,7 +643,7 @@ function notebook() {
 <header class="wrap p-head">
 <p class="mono kicker">Off the record</p>
 <h1 class="h1">Travel notebook</h1>
-<p class="lede">Drawings and watercolours made while travelling, or just looking around — not for any project.</p>
+<p class="lede">Drawings and watercolours made while travelling, or just looking around. None of them is for a project.</p>
 </header>
 <div class="wrap section nb-page">
 <ul class="nb-grid" role="list">${tiles}</ul>
