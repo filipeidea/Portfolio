@@ -136,20 +136,20 @@ window.PROJECTS = [
     category: "Residential",
     year: "2025",
     yearNote: "design",
-    area: "21,395 m²",
+    area: "21,400 m²",
     practice: "Architects Office",
     position: "Project Leader",
     stages: ["Schematic design"],
     role: "Project Leader at Architects Office, from the kick-off through the four presentations of the schematic design (2025–2026).",
     awards: [],
-    credit: "Confidential project, in development. The client and the name of the development are withheld; images © Architects Office, shown for portfolio purposes only.",
+    credit: "Project in development. Images © Architects Office, shown for portfolio purposes only.",
     summary:
       "A residential tower in Londrina built on one square grid: four apartments per floor around a central core, behind a deep concrete frame.",
     description: [
       "The site is a 2,335 m² plot in the Gleba Palhano district. The brief asked for apartments with three suites, four per floor, and a leisure floor with a 25 m pool, a gym and gourmet spaces.",
       "The concept starts from the square: the Renaissance plans of the Palazzo Farnese and Palladio’s Villa La Rotonda, and the Sierpinski carpet, a square divided into nine with its centre removed, repeated at every scale. The tower follows the same rule — a square plan with the core at its centre and four apartments around it.",
       "One structural grid of 5.60 m, divided into 1.40 m modules, organises everything: two parking spaces fit between columns in the basements, and the bedrooms, bathrooms and wardrobes take whole modules above. On the facade the grid becomes a deep concrete frame filled with glazing, timber screens and balconies.",
-      "92 apartments of about 120 m² each, with 21,395 m² of built area."
+      "92 apartments of about 120 m² each, with 21,400 m² of built area."
     ],
     cover: "murata/front",
     gallery: [
@@ -206,7 +206,7 @@ window.PROJECTS = [
         { img: "iguatemi/model-hand", alt: "A hand placing the top block on the physical model of the tower", caption: "Stacking the blocks by hand" }
       ] }
     ],
-    team: "Greg Bousquet, Sávio Jobim, Larissa Oliveira, Rafael Igayara, Fiama Costa, Filipe Meltzer, Caio Caccaos, Stephany Smynniuk, Thiago Buccieri Santana, Pedro Teixeira",
+    team: "Greg Bousquet, Sávio Jobim, Larissa Oliveira, Rafael Igayara, Fiama Costa, Filipe Meltzer, Caio Caccaos, Stephany Smynniuk, Thiago Buccieri, Pedro Teixeira",
     featured: true
   },
   {
@@ -243,13 +243,12 @@ window.PROJECTS = [
         { img: "quinta/elevations", alt: "Two hand-drawn elevations of the estate buildings in the landscape", caption: "Elevation sketches" }
       ] }
     ],
-    team: "Greg Bousquet, Sávio Jobim, Larissa Oliveira, Rafael Igayara, Daniela Bertuol, Filipe Meltzer, Ana Thereza Sacchi, Thiago Buccieri Santana",
+    team: "Greg Bousquet, Sávio Jobim, Larissa Oliveira, Rafael Igayara, Daniela Bertuol, Filipe Meltzer, Ana Thereza Sacchi, Thiago Buccieri",
     featured: true
   },
   {
-    slug: "casa-sapucai", // also known as Casa BVV; Triptyque Architecture (confirmed by Filipe). Location, area and year from SHEET. Old addresses casa-bvv / casa-sapucaia forward here.
+    slug: "casa-sapucai", // Triptyque Architecture (confirmed by Filipe). Location, area and year from SHEET. Old addresses casa-bvv / casa-sapucaia forward here.
     title: "Casa Sapucaí",
-    aka: "Casa BVV",
     location: "Quinta da Baronesa, SP, Brazil",
     typology: "Single-family residential",
     category: "Residential",
@@ -277,7 +276,7 @@ window.PROJECTS = [
         { img: "bvv/axo", alt: "Axonometric of the house volumes on the plot", caption: "Axonometric" }
       ] }
     ],
-    team: "Greg Bousquet, João Vieira, Daniela Bertuol, Filipe Meltzer, Jorge Vassalo Sales Góz, Fernando Longhi, Livia Frugoli, Thiago Buccieri, Herbert Anthony",
+    team: "Greg Bousquet, João Vieira, Daniela Bertuol, Filipe Meltzer, Jorge Vassalo Sales Góz, Fernando Longhi, Lívia Frugoli, Thiago Buccieri, Herbert Anthony",
     featured: true
   },
   {
@@ -322,7 +321,7 @@ window.PROJECTS = [
     location: "Tramandaí, RS, Brazil",
     typology: "Cultural & civic · undergraduate thesis",
     category: "Academic",
-    year: null,
+    year: 2018,
     yearNote: null,
     area: null,
     practice: "UNISINOS — undergraduate final thesis",
@@ -360,7 +359,7 @@ window.PROJECTS = [
   {
     slug: "gramado",
     title: "Gramado",
-    aka: "Hortensias SN",
+    aka: "Hortênsias SN",
     location: "Gramado, RS, Brazil",
     typology: "Residential building",
     category: "Residential",
@@ -416,7 +415,7 @@ window.PROJECTS = [
         { img: "gaivota/axo", alt: "Axonometric of the tower within its city block", caption: "Urban massing study" }
       ] }
     ],
-    team: "Greg Bousquet, Sávio Jobim, Larissa Oliveira, Rafael Igayara, Maria Gabriela Stabile, Filipe Meltzer, Livia Frugoli, Thiago Buccieri Santana",
+    team: "Greg Bousquet, Sávio Jobim, Larissa Oliveira, Rafael Igayara, Maria Gabriella Stabile, Filipe Meltzer, Lívia Frugoli, Thiago Buccieri",
     featured: false
   },
   {

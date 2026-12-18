@@ -480,7 +480,7 @@ function profile() {
 <div class="pt-text">
 <div class="prose">
 <p class="lede">I’m an architect and urbanist, and I like working at the start of a project. I look at the brief, the zoning rules and the site, work out what can be built there and in what shape, and the proposal grows from that.</p>
-<p>Since 2021 I’ve been in the concept team at Architects Office in São Paulo, doing feasibility and zoning studies, schematic designs and project presentations for sites in Brazil and Portugal. I led Murata 157, a 21,395 m² residential building in Londrina. Counting Architects Office and Triptyque, that’s ${LEDGER.length} projects in ${CITIES.length} cities: ${STAGE_PROSE}.</p>
+<p>Since 2021 I’ve been in the concept team at Architects Office in São Paulo, doing feasibility and zoning studies, schematic designs and project presentations for sites in Brazil and Portugal. I led Murata 157, a 21,400 m² residential building in Londrina. Counting Architects Office and Triptyque, that’s ${LEDGER.length} projects in ${CITIES.length} cities: ${STAGE_PROSE}.</p>
 <p>Before that I ran my own practice for three years (2018–2021), taking houses and interiors from the first sketch through approval to the building site. I studied at UNISINOS, with an exchange at the Universidad Nacional de Mar del Plata in Argentina. I still think best with a pencil in hand.</p>
 </div>
 <p class="intro-links"><a class="link-arrow" href="resume.html">View the résumé ${ARROW}</a> <a class="link-arrow" href="${FACTS.cv}" download>Download CV (PDF) ${ARROW}</a></p>
@@ -497,7 +497,7 @@ function profile() {
 <div>
 <p class="lede">${esc(FACTS.headline)}</p>
 <dl class="ai-list">${FACTS.aiTools.map((t) => `<div><dt>${esc(t.title)}</dt><dd>${esc(t.text)}</dd></div>`).join("")}</dl>
-<p class="actions"><a class="link-arrow" href="lab.html">Two of the tools are free to use in the Lab ${ARROW}</a></p>
+<p class="actions"><a class="link-arrow" href="lab.html">Two building-code tools, emergency stairs and elevator traffic, are free to use in the Lab ${ARROW}</a></p>
 </div>
 </section>
 
@@ -551,7 +551,7 @@ function resume() {
 ${entries(FACTS.experience.slice(1), true)}
 <h2>AI and digital tools</h2>
 <ul class="ai-r">${FACTS.aiTools.map((t) => `<li><strong>${esc(t.title)}</strong> <span>${esc(t.text)}</span></li>`).join("")}</ul>
-<p class="muted-s">Two of the tools can be used at <a href="lab.html">filipeidea.github.io/Portfolio/lab.html</a>.</p>
+<p class="muted-s">Two building-code tools can be used at <a href="lab.html">filipeidea.github.io/Portfolio/lab.html</a>.</p>
 <h2>Education</h2>
 <ul class="small-list">${FACTS.education.map((e) => `<li>${esc(e.what)}<span>${esc(e.where)} · ${e.when}</span></li>`).join("")}</ul>
 </div>

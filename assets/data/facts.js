@@ -38,9 +38,9 @@ window.FACTS = {
     { name: "Pamplona 1704", year: 2026, type: "Mixed-use", area: 125490.67, city: "São Paulo, SP", role: "Dedicated architect", stage: "EV" },
     { name: "Valente-Meireles", year: 2024, type: "Residential building", area: 9874.19, city: "Fortaleza, CE", role: "Architect", stage: "EP" },
     { name: "1144", year: 2024, type: "Residential building", area: 42708.29, city: "Goiânia, GO", role: "Dedicated architect", stage: "AP" },
-    { name: "Hortensias SN", year: 2023, type: "Residential building", area: 6238.04, city: "Gramado, RS", role: "Dedicated architect", stage: "EP", slug: "gramado" },
+    { name: "Hortênsias SN", year: 2023, type: "Residential building", area: 6238.04, city: "Gramado, RS", role: "Dedicated architect", stage: "EP", slug: "gramado" },
     { name: "Monolyt", year: 2022, type: "Residential building", area: 11473.58, city: "Balneário Camboriú, SC", role: "Architect", stage: "EP", slug: "monolyt" },
-    { name: "Murata 157", year: 2025, type: "Residential building", area: 21394.86, city: "Londrina, PR", role: "Project Leader", stage: "EP", slug: "murata-157" },
+    { name: "Murata 157", year: 2025, type: "Residential building", area: 21400, city: "Londrina, PR", role: "Project Leader", stage: "EP", slug: "murata-157" },
     { name: "Penteado 84", year: 2022, type: "Residential building", area: 3367.12, city: "São Paulo, SP", role: "Dedicated architect", stage: "EV" },
     { name: "Gaivota 530", year: 2024, type: "Residential building", area: 21725.63, city: "São Paulo, SP", role: "Dedicated architect", stage: "EV", slug: "gaivota" },
     { name: "Leite 668", year: 2025, type: "Residential building", area: 6564.54, city: "São Paulo, SP", role: "Dedicated architect", stage: "EP" },
@@ -105,7 +105,7 @@ window.FACTS = {
       role: "Architect, concept team",
       points: [
         "Housing, mixed-use, corporate, hospitality and urban design projects in Brazil and Portugal: feasibility studies, schematic design and coordination with the engineering consultants.",
-        "Project Leader for Murata 157, a 21,395 m² residential building in Londrina.",
+        "Project Leader for Murata 157, a 21,400 m² residential building in Londrina.",
         "Zoning, site and area studies for São Paulo and other states; floor plans for the São Paulo housing market; concept presentations and storytelling.",
         "Key projects: Pamplona 1704 (125,491 m² mixed-use, São Paulo), Moraes SN (51,592 m² mixed-use, Natal) and Iguatemi 306 (49,811 m² corporate, São Paulo)."
       ]

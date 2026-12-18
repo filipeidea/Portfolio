@@ -158,11 +158,11 @@ light = Font(p1.Resources.Font.T1_2)
 bold1 = Font(p1.Resources.Font.T1_3)
 ops = list(pikepdf.parse_content_stream(p1))
 
-# a) "over seven years" -> "over eight years"
+# a) "over seven years" -> "over ten years" (counted from 2016, Schelle; Filipe, 18 Dec 2026)
 i = find(ops, "TJ", "Architect with over seven", light)
 chars = text_of(ops[i][0][0], light)
 s = "".join(c for c, _ in chars); j = s.index("seven")
-new = chars[:j] + [(c, 0.0) for c in "eight"] + chars[j + 5:]
+new = chars[:j] + [(c, 0.0) for c in "ten"] + chars[j + 5:]
 ops[i] = ([to_tj(new, light)], ops[i][1])
 
 # b) the two "Passionate…" lines become the AI line of the summary (approved 29 Oct 2026). They sit
@@ -325,7 +325,7 @@ for col, items in enumerate(AI_COLS):
             new_ops += line_ops(runs, COL_X[col], y); y -= AI_LEAD
         y -= AI_GAP
     if col == 0:  # where two of the tools can be used
-        lab = [(light, "Two of the tools can be used at "), (bold1, LAB_URL)]
+        lab = [(light, "Two building-code tools can be used at "), (bold1, LAB_URL)]
         lab_lines = [[lab[0]], [lab[1]]]
         for runs in lab_lines:
             new_ops += line_ops(runs, COL_X[col], y)
