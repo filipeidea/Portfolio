@@ -337,6 +337,7 @@ window.PROJECTS = [
       "Concept and materials were inspired by the sarilhos: small elevated timber shelters on striking posts set in the lagoon, used by local fishermen to store their boats. Many are in poor condition or hard to reach. The 'port' does not receive large ships; it welcomes the small fisherman with contemporary versions of the sarilho, giving more democratic access to this tool of artisanal fishing.",
       "The project was approved by the examining board and praised for its originality and execution."
     ],
+    credit: "Images by the author. The renders were reworked with generative AI from the original thesis renders, keeping the design.",
     cover: "tramandai/canopy",
     gallery: [
       { layout: "full", img: "tramandai/canopy", alt: "Dusk view of the long timber canopy and a dark concrete volume beside a reflecting pool" },
@@ -346,7 +347,7 @@ window.PROJECTS = [
       { layout: "wide", img: "tramandai/hall", alt: "Interior hall with a large suspended sculptural installation" },
       { layout: "wide", img: "tramandai/boardwalk", alt: "Cyclists and café tables on the boardwalk along the curved timber building" },
       { layout: "wide", img: "tramandai/approach", alt: "The long curved building seen across the street, with a cyclist in the foreground" },
-      { layout: "wide", img: "tramandai/street", alt: "The canopy at the end of a street framing the lagoon and hills" },
+      { layout: "wide", img: "tramandai/street", alt: "The timber canopy and the concrete tower at the end of a residential street" },
       { layout: "pair", images: [
         { img: "tramandai/elevations", alt: "Five long elevations of the complex", caption: "Elevations" },
         { img: "tramandai/section", alt: "Wall section and exploded axonometric of the timber structure", caption: "Construction section" }

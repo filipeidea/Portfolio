@@ -718,7 +718,7 @@ window.IMAGES = {
   ]
  },
  "tramandai/approach": {
-  "r": 2.4,
+  "r": 2.4032,
   "w": [
    640,
    1280,
@@ -726,7 +726,7 @@ window.IMAGES = {
   ]
  },
  "tramandai/boardwalk": {
-  "r": 2.4,
+  "r": 2.4032,
   "w": [
    640,
    1280,
@@ -734,7 +734,7 @@ window.IMAGES = {
   ]
  },
  "tramandai/canopy": {
-  "r": 2.4,
+  "r": 2.4032,
   "w": [
    640,
    1280,
@@ -758,7 +758,7 @@ window.IMAGES = {
   ]
  },
  "tramandai/lagoon": {
-  "r": 2.4,
+  "r": 2.4032,
   "w": [
    640,
    1280,
@@ -790,7 +790,7 @@ window.IMAGES = {
   ]
  },
  "tramandai/square": {
-  "r": 2.4,
+  "r": 2.4032,
   "w": [
    640,
    1280,
@@ -798,7 +798,7 @@ window.IMAGES = {
   ]
  },
  "tramandai/street": {
-  "r": 2.4,
+  "r": 2.4032,
   "w": [
    640,
    1280,
