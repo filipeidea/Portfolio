@@ -50,6 +50,7 @@ const TYPOLOGY = FACTS.typologies.map((t) => {
 const PLURAL = { EV: ["feasibility study", "feasibility studies"], EP: ["schematic design", "schematic designs"],
   AP: ["design development", "design developments"], PE: ["construction documents package", "construction documents packages"] };
 const STAGE_LINE = Object.entries(STAGE_COUNT).map(([k, n]) => `${n} ${PLURAL[k][n === 1 ? 0 : 1]}`).join(" · ");
+const STAGE_PROSE = STAGE_LINE.split(" · ").reduce((acc, x, i, all) => acc + (i === 0 ? "" : i === all.length - 1 ? " and " : ", ") + x, ""); // the same, as a sentence
 
 // ---------- helpers ----------
 const isTeam = (p) => !!p.practice && !/UNISINOS/.test(p.practice); // office projects are team work
@@ -478,9 +479,9 @@ function profile() {
 <div class="portrait">${img(r, "profile/portrait", "Portrait of Filipe Meltzer, seated, in black and white", { sizes: "(min-width: 900px) 30vw, 100vw", eager: true })}</div>
 <div class="pt-text">
 <div class="prose">
-<p class="lede">I’m an architect and urbanist focused on concept design. I start from the brief, the zoning rules and the site — what can be built, how much and in what form — and turn that into a clear architectural proposal.</p>
-<p>Since 2021 I have worked in the concept team at Architects Office in São Paulo, on projects in Brazil and Portugal: feasibility and zoning studies, schematic designs and the presentation of each concept. I was Project Leader for Murata 157, a 21,395 m² residential building in Londrina. With Architects Office and Triptyque: ${LEDGER.length} projects in ${CITIES.length} cities, ${STAGE_LINE}.</p>
-<p>Before that I ran my own practice (2018–2021), from first sketch to permit and site, after two years at Schelle Architecture + Design. I graduated from UNISINOS, with an exchange at the Universidad Nacional de Mar del Plata. Hand sketching remains central to how I think.</p>
+<p class="lede">I’m an architect and urbanist, and I like working at the start of a project. I look at the brief, the zoning rules and the site, work out what can be built there and in what shape, and the proposal grows from that.</p>
+<p>Since 2021 I’ve been in the concept team at Architects Office in São Paulo, doing feasibility and zoning studies, schematic designs and project presentations for sites in Brazil and Portugal. I led Murata 157, a 21,395 m² residential building in Londrina. Counting Architects Office and Triptyque, that’s ${LEDGER.length} projects in ${CITIES.length} cities: ${STAGE_PROSE}.</p>
+<p>Before that I ran my own practice for three years (2018–2021), taking houses and interiors from the first sketch through approval to the building site. I started out at Schelle Architecture + Design, where I spent two years. I studied at UNISINOS, with an exchange at the Universidad Nacional de Mar del Plata in Argentina. I still think best with a pencil in hand.</p>
 </div>
 <p class="intro-links"><a class="link-arrow" href="resume.html">View the résumé ${ARROW}</a> <a class="link-arrow" href="${FACTS.cv}" download>Download CV (PDF) ${ARROW}</a></p>
 </div>
@@ -503,7 +504,7 @@ function profile() {
 <section class="cv-block" aria-labelledby="rec">
 <h2 id="rec" class="mono">Recognition</h2>
 <div>
-<p class="lede">${FACTS.awards.length} international awards and ${PRESS_COUNT} publications for team projects at Architects Office in which I took part — Monolyt, Masterplan Uruçuca and Casa PAR.</p>
+<p class="lede">${FACTS.awards.length} international awards and ${PRESS_COUNT} publications for Architects Office team projects I worked on: Monolyt, Masterplan Uruçuca and Casa PAR.</p>
 <p class="actions"><a class="link-arrow" href="recognition.html">Awards and press ${ARROW}</a></p>
 </div>
 </section>

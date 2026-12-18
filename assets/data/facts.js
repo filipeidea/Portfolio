@@ -104,7 +104,7 @@ window.FACTS = {
       org: "Architects Office", when: "2021 — Present", where: "São Paulo, Brazil",
       role: "Architect, concept team",
       points: [
-        "Projects for housing, mixed-use, corporate, hospitality and urban design in Brazil and Portugal — feasibility studies, schematic design and coordination with engineering consultants.",
+        "Housing, mixed-use, corporate, hospitality and urban design projects in Brazil and Portugal: feasibility studies, schematic design and coordination with the engineering consultants.",
         "Project Leader for Murata 157, a 21,395 m² residential building in Londrina.",
         "Zoning, site and area studies for São Paulo and other states; floor plans for the São Paulo housing market; concept presentations and storytelling.",
         "Key projects: Pamplona 1704 (125,491 m² mixed-use, São Paulo), Moraes SN (51,592 m² mixed-use, Natal) and Iguatemi 306 (49,811 m² corporate, São Paulo)."
