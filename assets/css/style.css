@@ -330,9 +330,18 @@ figcaption { margin-top: 10px; }
 
 /* ---------- Profile ---------- */
 .profile-top { display: grid; gap: 40px; padding-block: clamp(36px, 5vw, 72px) clamp(48px, 6vw, 88px); }
-@media (min-width: 900px) { .profile-top { grid-template-columns: 4fr 8fr; gap: 64px; align-items: start; } }
+.pt-head .h1 { margin-bottom: 0; }
 .profile-top .h1 { max-width: 14ch; }
-.profile-top .prose { margin: 28px 0; }
+.profile-top .prose { margin: 0 0 28px; }
+.pt-text .intro-links { margin-bottom: 0; }
+/* desktop: title over the text; the portrait sits beside the text, top and bottom aligned with it */
+@media (min-width: 900px) {
+  .profile-top { grid-template-columns: 4fr 8fr; column-gap: 64px; row-gap: 32px; align-items: stretch; }
+  .pt-head { grid-column: 2; grid-row: 1; }
+  .portrait { grid-column: 1; grid-row: 2; position: relative; max-width: none; }
+  .portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+  .pt-text { grid-column: 2; grid-row: 2; }
+}
 .cv-block { display: grid; gap: 24px; padding-block: clamp(36px, 4vw, 64px); border-top: 1px solid var(--line); }
 .cv-block > h2 { margin: 0; }
 @media (min-width: 900px) { .cv-block { grid-template-columns: 3fr 9fr; gap: 64px; } }

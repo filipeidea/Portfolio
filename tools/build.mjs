@@ -471,15 +471,16 @@ function profile() {
   const body = `<main id="main">
 <div class="wrap">
 <section class="profile-top" aria-labelledby="p-h">
-<div class="portrait">${img(r, "profile/portrait", "Portrait of Filipe Meltzer, seated, in black and white", { sizes: "(min-width: 900px) 30vw, 100vw", eager: true })}</div>
-<div>
+<header class="pt-head">
 <p class="mono kicker">Profile</p>
 <h1 id="p-h" class="h1">Architect &amp; Urbanist</h1>
+</header>
+<div class="portrait">${img(r, "profile/portrait", "Portrait of Filipe Meltzer, seated, in black and white", { sizes: "(min-width: 900px) 30vw, 100vw", eager: true })}</div>
+<div class="pt-text">
 <div class="prose">
-<p class="lede">I’m an architect and urbanist focused on concept design and architectural development. My work starts with the brief, the zoning rules and the site: what can be built, how much, and in what form — and how to turn that into a clear architectural proposal.</p>
-<p>Since 2021 I have worked in the concept team at Architects Office in São Paulo, on projects in Brazil and Portugal: feasibility studies, zoning and area analyses for São Paulo and other states, schematic designs, coordination with engineering consultants, and the presentation of each concept. I was Project Leader for Murata 157, a 21,395 m² residential building in Londrina. Since 2021, at Architects Office and Triptyque, I have worked on ${LEDGER.length} projects in ${CITIES.length} cities: ${STAGE_LINE}.</p>
-<p>Before that I ran my own practice (2018–2021), taking residential and interior projects from first design through permit approval, construction drawings and site management, after two years as a designer at Schelle Architecture + Design. Hand sketching remains central to how I think and communicate.</p>
-<p>I graduated in Architecture and Urbanism from UNISINOS in Rio Grande do Sul, with an academic exchange at the Universidad Nacional de Mar del Plata, Argentina.</p>
+<p class="lede">I’m an architect and urbanist focused on concept design. I start from the brief, the zoning rules and the site — what can be built, how much and in what form — and turn that into a clear architectural proposal.</p>
+<p>Since 2021 I have worked in the concept team at Architects Office in São Paulo, on projects in Brazil and Portugal: feasibility and zoning studies, schematic designs and the presentation of each concept. I was Project Leader for Murata 157, a 21,395 m² residential building in Londrina. With Architects Office and Triptyque: ${LEDGER.length} projects in ${CITIES.length} cities, ${STAGE_LINE}.</p>
+<p>Before that I ran my own practice (2018–2021), from first sketch to permit and site, after two years at Schelle Architecture + Design. I graduated from UNISINOS, with an exchange at the Universidad Nacional de Mar del Plata. Hand sketching remains central to how I think.</p>
 </div>
 <p class="intro-links"><a class="link-arrow" href="resume.html">View the résumé ${ARROW}</a> <a class="link-arrow" href="${FACTS.cv}" download>Download CV (PDF) ${ARROW}</a></p>
 </div>
