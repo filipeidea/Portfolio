@@ -12,7 +12,7 @@
  */
 window.FACTS = {
   name: "Filipe Meltzer",
-  title: "Architect & Urbanist",
+  title: "Senior Architect & Urbanist", // senior at Architects Office since 2024 (Filipe, 22 Dec 2026)
   base: "São Paulo, Brazil",
   registration: "CAU/BR 145917-1", // PF, cover page
   email: "filipeidea@gmail.com", // changed by Filipe, 29 Oct 2026 (was the Outlook address)
@@ -102,7 +102,7 @@ window.FACTS = {
   experience: [
     {
       org: "Architects Office", when: "2021 — Present", where: "São Paulo, Brazil",
-      role: "Architect, concept team",
+      role: "Senior Architect since 2024, concept team",
       points: [
         "Housing, mixed-use, corporate, hospitality and urban design projects in Brazil and Portugal: feasibility studies, schematic design and coordination with the engineering consultants.",
         "Project Leader for Murata 157, a 21,400 m² residential building in Londrina.",

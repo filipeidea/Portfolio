@@ -190,7 +190,7 @@ function home() {
   const body = `<main id="main">
 <section class="wrap intro" aria-labelledby="intro-h">
 <h1 id="intro-h" class="sr-only">Filipe Meltzer — Architect &amp; Urbanist</h1>
-<p class="lede">Architect and urbanist in São Paulo, turning briefs, zoning rules and site conditions into feasibility studies and schematic designs.</p>
+<p class="lede">Senior architect and urbanist in São Paulo, turning briefs, zoning rules and site conditions into feasibility studies and schematic designs.</p>
 <p class="intro-links"><a class="link-arrow" href="#projects">Selected projects ${ARROW}</a> <a class="link-arrow" href="profile.html">Profile ${ARROW}</a> <a class="link-arrow" href="#contact">Contact ${ARROW}</a></p>
 </section>
 <section class="wrap opening" aria-label="Featured projects">
@@ -474,13 +474,13 @@ function profile() {
 <section class="profile-top" aria-labelledby="p-h">
 <p class="mono kicker pt-kicker">Profile</p>
 <header class="pt-head">
-<h1 id="p-h" class="h1">Architect &amp; Urbanist</h1>
+<h1 id="p-h" class="h1">Senior Architect &amp; Urbanist</h1>
 </header>
 <div class="portrait">${img(r, "profile/portrait", "Portrait of Filipe Meltzer, seated, in black and white", { sizes: "(min-width: 900px) 30vw, 100vw", eager: true })}</div>
 <div class="pt-text">
 <div class="prose">
-<p class="lede">I’m an architect and urbanist, and I like working at the start of a project. I look at the brief, the zoning rules and the site, work out what can be built there and in what shape, and the proposal grows from that.</p>
-<p>Since 2021 I’ve been in the concept team at Architects Office in São Paulo, doing feasibility and zoning studies, schematic designs and project presentations for sites in Brazil and Portugal. I led Murata 157, a 21,400 m² residential building in Londrina. Counting Architects Office and Triptyque, that’s ${LEDGER.length} projects in ${CITIES.length} cities: ${STAGE_PROSE}.</p>
+<p class="lede">I’m a senior architect and urbanist, and I like working at the start of a project. I look at the brief, the zoning rules and the site, work out what can be built there and in what shape, and the proposal grows from that.</p>
+<p>I’ve been in the concept team at Architects Office in São Paulo since 2021, as a senior architect since 2024, doing feasibility and zoning studies, schematic designs and project presentations for sites in Brazil and Portugal. I led Murata 157, a 21,400 m² residential building in Londrina. Counting Architects Office and Triptyque, that’s ${LEDGER.length} projects in ${CITIES.length} cities: ${STAGE_PROSE}.</p>
 <p>Before that I ran my own practice for three years (2018–2021), taking houses and interiors from the first sketch through approval to the building site. I studied at UNISINOS, with an exchange at the Universidad Nacional de Mar del Plata in Argentina. I still think best with a pencil in hand.</p>
 </div>
 <p class="intro-links"><a class="link-arrow" href="resume.html">View the résumé ${ARROW}</a> <a class="link-arrow" href="${FACTS.cv}" download>Download CV (PDF) ${ARROW}</a></p>
@@ -543,7 +543,7 @@ function resume() {
 <h1 id="r-name">${esc(FACTS.name)}</h1>
 <p class="role">${esc(FACTS.title)}</p>
 <p class="contact-line"><span>${esc(FACTS.base)}</span><a href="${FACTS.linkedin}" rel="noopener">linkedin.com/in/filipemeltzer</a>${FACTS.email ? `<a href="mailto:${esc(FACTS.email)}">${esc(FACTS.email)}</a>` : ""}<span>${esc(FACTS.registration)}</span></p>
-<p class="summary">Architect and urbanist working on residential, mixed-use, hospitality, corporate and urban-scale projects, who builds his own digital tools and uses AI to speed up feasibility, documentation and presentation. Concept design, feasibility, zoning and area studies, schematic design, coordination with engineering consultants and architectural representation, including hand sketching.</p>
+<p class="summary">Senior architect and urbanist working on residential, mixed-use, hospitality, corporate and urban-scale projects, who builds his own digital tools and uses AI to speed up feasibility, documentation and presentation. Concept design, feasibility, zoning and area studies, schematic design, coordination with engineering consultants and architectural representation, including hand sketching.</p>
 <div class="r-grid">
 <div>
 <h2>Experience</h2>
